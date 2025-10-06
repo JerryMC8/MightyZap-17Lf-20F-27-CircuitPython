@@ -16,6 +16,7 @@
 ModbusRTUClientClass MZ(Port1);
 uint8_t  MZ_ID = 1;
 uint32_t BAUD  = 115200;     // Cambiable con 'baudbps'/'baudraw' + 'restart'
+//uint32_t BAUD = 38400;
 bool     verbose = false;
 
 // ===== ROM (no volátil) =====
